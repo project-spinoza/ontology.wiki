@@ -6,4 +6,4 @@ Navigate to the ontology directory and run the following command
 `mvn clean compile package`
 #Running the application
 run the following command from the root directory
-`java -jar target/ontology-v1.0-fat.jar -conf tweets.txt`
+`java -jar target/ontology-v1.0-fat.jar tweets.txt`
