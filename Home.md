@@ -15,5 +15,5 @@ Run the following command from the root directory
 # Rusult
 The final result will be stored in `result.txt` file, at root directory of project. 
 
-'result.txt' file will contain useful information like `frequency` of term, `overallFrequency` of term etc.
+`result.txt` file will contain useful information like `frequency` of term, `overallFrequency` of term etc.
 
