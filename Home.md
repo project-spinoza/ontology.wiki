@@ -12,7 +12,7 @@ Run the following command from the root directory
 
 `java -jar target/ontology-v1.0-fat.jar tweets.txt ontologies.json`
 
-# Rusult
+# Result
 The final result will be stored in `result.txt` file, at root directory of project. 
 
 `result.txt` file will contain useful information something like `frequency` of term, `overallFrequency` of term etc.
