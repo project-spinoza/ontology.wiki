@@ -10,4 +10,10 @@ Navigate to the ontology directory and run the following command
 #Running the application
 Run the following command from the root directory
 
-`java -jar target/ontology-v1.0-fat.jar tweets.txt`
+`java -jar target/ontology-v1.0-fat.jar tweets.txt ontologies.json`
+
+# Rusult
+The final result will be stored in `result.txt` file, at root directory of project. 
+
+'result.txt' file will contain useful information like `frequency` of term, `overallFrequency` of term etc.
+
