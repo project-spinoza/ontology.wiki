@@ -5,6 +5,7 @@ Clone the Ontology repository on your machine.
 # How to build the application
 
 Navigate to the ontology directory and run the following command
+
 `mvn clean compile package`
 #Running the application
 run the following command from the root directory
