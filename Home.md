@@ -1,4 +1,6 @@
-### Running Ontology Example
+# Running Ontology Example
+
+### Cloning Ontology example project
 Clone the Ontology repository on your machine
 
 `git clone https://github.com/project-spinoza/ontology.git`
