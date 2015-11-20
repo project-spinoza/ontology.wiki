@@ -1,5 +1,5 @@
 # Running Ontology Example
-This particular example is implemented in Java(A high-level programming language).
+This particular example is implemented in Java.
 
 ### Cloning Ontology example project
 Clone the Ontology repository on your machine
