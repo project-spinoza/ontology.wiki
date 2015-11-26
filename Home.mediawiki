@@ -1,0 +1,10 @@
+<h1>Ontology</h2>
+
+<h3> Purpose</h3>
+The purpose of this project is to analyze tweets and against ontologies (collection of hierarchal data).
+
+<h3> License</h3>
+The code is licensed using the [[Apache License Version 2.0| http://www.apache.org/licenses/LICENSE-2.0]]
+<br><br>
+[[Milestone| https://github.com/project-spinoza/ontology/wiki/Milestone]]<br>
+[[Documentation| https://github.com/project-spinoza/ontology/wiki/Setup]]
