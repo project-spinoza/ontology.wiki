@@ -1,4 +1,4 @@
-<h1>Ontology</h2>
+<h1>Ontology</h1>
 
 <h3> Purpose</h3>
 The purpose of this project is to analyze tweets and against ontologies (collection of hierarchal data).
