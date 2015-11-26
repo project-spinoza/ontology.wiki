@@ -1,15 +1,14 @@
-# Running Ontology Example
-This particular example is implemented in Java.
+# Ontology
+## Usage:
 
-### Cloning Ontology example project
-Clone the Ontology repository on your machine
+### Download zip or Clone it using the following command
 
 `git clone https://github.com/project-spinoza/ontology.git`
 ### How to build the application
 
 Navigate to the ontology directory and run the following command
 
-`mvn clean compile package`
+`mvn clean package`
 ### Running the application
 Run the following command from the root directory
 
