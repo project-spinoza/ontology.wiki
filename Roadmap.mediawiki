@@ -10,9 +10,9 @@
 {|
 |No. || Title || Usage || Status
 |-
-|2.1 || code cleanup || code cleanup and standards || In Progress
+|2.1 || code cleanup || code cleanup & code standards || In Progress
 |-
-|2.2 || test cases || writing test cases || P
+|2.2 || test cases || write test cases || P
 |-
 |2.3 || scripts || write shell & batch scripts || P
 |}
