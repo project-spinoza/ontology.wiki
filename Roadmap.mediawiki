@@ -14,5 +14,5 @@
 |-
 |2.2 || test cases || writing test cases || P
 |-
-|2.3 || scripts || write shell & batch scripts || In Progress
+|2.3 || scripts || write shell & batch scripts || P
 |}
