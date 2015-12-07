@@ -5,3 +5,14 @@
 |-
 |1 || Initial Version || [[view| http://openspinoza.org/ontology/running-ontology-example]] || Done
 |}
+<br>
+<h4>2. <code>MS_DEC_MID_2015</code></h4>
+{|
+|No. || Title || Usage || Status
+|-
+|2.1 || Code Cleanup || code cleanup and standards || In Progress
+|-
+|2.2 || Test Cases || Writing Test Cases || P
+|-
+|2.3 || Shell Script || write shell and batch files || In Progress
+|}
