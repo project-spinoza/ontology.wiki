@@ -22,7 +22,7 @@
 {|
 |No. || Title || Usage || Status
 |-
-|3.1 || ML || Think On Using Machine Learning On Ontologies || P
+|3.1 || ML || Think on Using <code>Machine Learning</code on <code>Ontologies</code> || P
 |-
 |3.2 || Code cleanup || code cleanup & code standards || P
 |-
