@@ -28,3 +28,29 @@
 |-
 |3.3 || test cases || write test cases || P
 |}
+
+<br>
+<h4>4. <code>MS_JAN_END_2016</code></h4>
+{|
+|No. || Desc || Status
+|-
+|4.1 || Use conceptNet on ontology data || Done
+|-
+|4.2 || Index conceptNet data || Done
+|-
+|4.3 || create service for indexedConceptNet data || Done
+|}
+
+<br>
+<h4>5. <code>MS_FEB_MID_2016</code></h4>
+{|
+|No. || Desc || Status
+|-
+|5.1 ||visualize ontology results data || Done
+|-
+|5.2 || generate pie graph || Done
+|-
+|5.3 || generate tree graph || Done
+|-
+|5.3 || generate bubble graph || Done
+|}
