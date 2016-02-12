@@ -38,7 +38,7 @@
 |-
 |4.2 || Index conceptNet data || Done
 |-
-|4.3 || create service for indexedConceptNet data || Done
+|4.3 || create service for indexed ConceptNet data || Done
 |}
 
 <br>
