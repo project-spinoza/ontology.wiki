@@ -43,7 +43,7 @@
 
 <br>
 <h4>5. <code>MS_FEB_MID_2016</code></h4>
-<b>onto-concept</b> https://github.com/project-spinoza/onto-concept)
+<b>onto-concept</b> https://github.com/project-spinoza/onto-concept
 {|
 |No. || Desc || Status
 |-
