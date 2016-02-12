@@ -43,9 +43,9 @@
 |-
 |4.3 || generate bubble graph || Done
 |-
-|4.2 || Code cleanup || code cleanup & code standards || P
+|4.2 || code cleanup & code standards || Done
 |-
-|4.3 || test cases || write test cases || P
+|4.3 || write test cases || Done
 |}
 
 <br>
